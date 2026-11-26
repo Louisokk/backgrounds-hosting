@@ -1050,7 +1050,9 @@
       "description": "A starlit lagoon behind glass, with the time as logo.",
       "href": "https://www.g-aesthetics.com",
       "icon": "authors/gaesthetics.png",
-      "background": "27",
+      "background": {
+        "scene": "sternlagune"
+      },
       "former": {
         "surface_mode": [
           "bar"
@@ -1090,9 +1092,9 @@
         "shortlinks_shadow_x": 0,
         "shortlinks_shadow_y": 0,
         "shortlinks_shadow_spread": 0,
-        "footer_divider_color": "#313335",
+        "footer_divider_color": "#1f3350",
         "footer_divider_opacity": 1,
-        "root_background": "#0d1424",
+        "root_background": "#1c2a38",
         "background_brightness": 100,
         "background_saturate": 100,
         "background_hue_rotate": 0,

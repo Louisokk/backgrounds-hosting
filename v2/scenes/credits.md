@@ -22,6 +22,7 @@ Schrift, keine Marken. Prompts und Varianten stehen im Prototyp
 | `kueste`       | `06-kueste-gpt-a.png`         | Claude im Auftrag des Owners | 17.11.2026 | 3840 × 2160, PNG |
 | `winter`       | `07-winter-gpt-b.png`         | Claude im Auftrag des Owners | 17.11.2026 | 3840 × 2160, PNG |
 | `wolkeninseln` | `08-wolkeninseln-gpt-a.png`   | Claude im Auftrag des Owners | 17.11.2026 | 3840 × 2160, PNG |
+| `sternlagune`  | `09-sternlagune-gpt-b.png`    | Claude im Auftrag des Owners | 26.11.2026 | 3840 × 2160, PNG |
 
 ## Abgeleitete Dateien
 

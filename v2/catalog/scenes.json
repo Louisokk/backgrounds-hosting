@@ -25,7 +25,7 @@
         "mist",
         "nature"
       ],
-      "premium": false,
+      "premium": true,
       "author": {
         "name": "G-Aesthetics",
         "origin": "official"
@@ -197,7 +197,7 @@
         "reflection",
         "nature"
       ],
-      "premium": false,
+      "premium": true,
       "author": {
         "name": "G-Aesthetics",
         "origin": "official"
@@ -339,7 +339,7 @@
         "water",
         "nature"
       ],
-      "premium": false,
+      "premium": true,
       "author": {
         "name": "G-Aesthetics",
         "origin": "official"

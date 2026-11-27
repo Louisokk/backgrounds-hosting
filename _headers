@@ -1,0 +1,26 @@
+# Cloudflare Pages custom headers: https://developers.cloudflare.com/pages/configuration/headers/
+# Images and videos: cached for one day, then served stale while revalidating for up to a week.
+# JSON (catalogs, content/shortlinks.json) has no rule and keeps the Pages default
+# "public, max-age=0, must-revalidate", so new scenes arrive immediately.
+# Access-Control-Allow-Origin: * is always added by Pages and stays untouched.
+
+/*.webp
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/*.png
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/*.jpg
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/*.jpeg
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/*.gif
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/*.mp4
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/*.webm
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800

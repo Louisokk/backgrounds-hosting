@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="244" height="84" viewBox="0 0 244 84"><defs><linearGradient id="h" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f7fa"/><stop offset=".5" stop-color="#c3ccd6"/><stop offset="1" stop-color="#e2e8ee"/></linearGradient></defs><path fill="#c3ccd6" d="M0 16H244V17H0ZM0 67H244V68H0ZM0 17H1V67H0ZM243 17H244V67H243Z"/><path fill="#5d6876" d="M1 17H243V18H1ZM1 66H243V67H1ZM1 18H2V66H1ZM242 18H243V66H242Z"/><g id="e">
+<path fill="url(#h)" d="M2 17C8 11 15 5 28 0C21.500 6 19 11 19.500 16Z"/>
+<path fill="#66717f" d="M11 17C15 10 20 5 28 0C21.500 6 19 11 19.500 16Z"/>
+<path fill="url(#h)" d="M25 16C29 11 34 8 41 5.800C37 9.500 36 12.500 36 16Z"/>
+<path fill="url(#h)" d="M0 50V16H70C44 17.500 24 19 13 25C5 30 2 39 0 50Z"/>
+<path fill="#66717f" d="M0 50C1 36 4 27 11 22.500C22 17.500 44 17 70 16C44 17.500 24 19 13 25C5 30 2 39 0 50Z"/>
+<path fill="#aeb8c4" d="M1 67V47C3 57 9 63 22 67Z"/>
+</g><use href="#e" transform="rotate(180 122 42)"/></svg>

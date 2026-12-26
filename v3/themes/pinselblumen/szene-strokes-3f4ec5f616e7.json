@@ -1,0 +1,1410 @@
+{
+  "inks": {
+    "rot": ["#8e0f1d", "#cb1a1f", "#f4744a", "#f7bd2e"],
+    "mohn": ["#b3151b", "#e23b22", "#f79a4c", "#fbd65e"],
+    "blau": ["#173a86", "#2a62b8", "#86b6e6", "#f4b81c"],
+    "gelb": ["#c97a06", "#efa814", "#fbd548", "#a50f1c"],
+    "violett": ["#5a1f74", "#8a3fa0", "#d28fc6", "#f7c948"],
+    "laub": ["#17512a", "#2f7d38", "#9cc13f", "#d9dd6a"],
+    "tief": ["#123f2a", "#1f6b45", "#5fa254", "#b9d05a"],
+    "oliv": ["#3d6b1f", "#6f9a2c", "#c3d255", "#eef0a8"],
+    "ast": ["#4a3a1c", "#7b6a2c", "#a99a4a", "#c4161c"],
+    "halm": ["#2c6b35", "#5b9a3c", "#b3cc4e", "#c4161c"],
+    "beere": ["#8e0f1d", "#d0201f", "#f58a5a", "#f7bd2e"],
+    "blaubeere": ["#1b2f73", "#3157a8", "#8fb4e4", "#f7bd2e"],
+    "kuckuck": ["#1f7a3c", "#efb01a", "#fbdc66", "#c4161c"],
+    "kuckuck2": ["#b3151b", "#f0851f", "#fbd05a", "#1f4fa3"]
+  },
+  "groups": [
+    {
+      "at": [1, 0],
+      "depth": 10,
+      "motifs": [
+        {
+          "kind": "stem",
+          "x": 20,
+          "y": 130,
+          "size": 300,
+          "turn": -1.9,
+          "ink": "ast",
+          "bend": -0.18
+        },
+        {
+          "kind": "stem",
+          "x": -215,
+          "y": 276,
+          "size": 290,
+          "turn": -1.62,
+          "ink": "ast",
+          "bend": 0.12
+        },
+        {
+          "kind": "stem",
+          "x": -110,
+          "y": 180,
+          "size": 256,
+          "turn": -3.05,
+          "ink": "tief",
+          "bend": 0.2
+        },
+        {
+          "kind": "stem",
+          "x": 10,
+          "y": 200,
+          "size": 282,
+          "turn": -2.68,
+          "ink": "tief",
+          "bend": -0.25
+        },
+        {
+          "kind": "fern",
+          "x": -150,
+          "y": 210,
+          "size": 330,
+          "turn": 3.4,
+          "ink": "halm",
+          "bend": 0.15
+        },
+        {
+          "kind": "fern",
+          "x": -255,
+          "y": 290,
+          "size": 220,
+          "turn": 3.6,
+          "ink": "halm",
+          "bend": -0.2
+        },
+        {
+          "kind": "fern",
+          "x": -40,
+          "y": 280,
+          "size": 400,
+          "turn": 3.25,
+          "ink": "halm",
+          "bend": 0.1
+        },
+        {
+          "kind": "curl",
+          "x": -330,
+          "y": 300,
+          "size": 84,
+          "turn": 3.49,
+          "ink": "laub",
+          "bend": -1
+        },
+        {
+          "kind": "curl",
+          "x": -425,
+          "y": 262,
+          "size": 74,
+          "turn": -0.75,
+          "ink": "laub",
+          "bend": 1
+        },
+        {
+          "kind": "curl",
+          "x": -90,
+          "y": 440,
+          "size": 120,
+          "turn": 2.97,
+          "ink": "laub",
+          "bend": 1
+        },
+        {
+          "kind": "spray",
+          "x": -235,
+          "y": 385,
+          "size": 72,
+          "turn": 3.6,
+          "ink": "gelb"
+        },
+        {
+          "kind": "spray",
+          "x": -140,
+          "y": 530,
+          "size": 80,
+          "turn": 3.42,
+          "ink": "blaubeere"
+        },
+        {
+          "kind": "leaf",
+          "x": -50,
+          "y": 150,
+          "size": 150,
+          "turn": -1.95,
+          "ink": "laub",
+          "bend": 0.3
+        },
+        {
+          "kind": "leaf",
+          "x": -95,
+          "y": 200,
+          "size": 90,
+          "turn": -0.75,
+          "ink": "tief",
+          "bend": -0.3
+        },
+        {
+          "kind": "leaf",
+          "x": -215,
+          "y": 280,
+          "size": 140,
+          "turn": 3.42,
+          "ink": "oliv",
+          "bend": 0.3
+        },
+        {
+          "kind": "leaf",
+          "x": -120,
+          "y": 270,
+          "size": 150,
+          "turn": 4.19,
+          "ink": "laub",
+          "bend": -0.3
+        },
+        {
+          "kind": "leaf",
+          "x": -60,
+          "y": 310,
+          "size": 170,
+          "turn": 2.62,
+          "ink": "tief",
+          "bend": 0.3
+        },
+        {
+          "kind": "leaf",
+          "x": -20,
+          "y": 230,
+          "size": 190,
+          "turn": 3.75,
+          "ink": "laub",
+          "bend": -0.3
+        },
+        {
+          "kind": "leaf",
+          "x": -150,
+          "y": 350,
+          "size": 140,
+          "turn": 2.27,
+          "ink": "oliv",
+          "bend": -0.2
+        },
+        {
+          "kind": "leaf",
+          "x": -10,
+          "y": 110,
+          "size": 150,
+          "turn": 4.36,
+          "ink": "tief",
+          "bend": 0.2
+        },
+        {
+          "kind": "leaf",
+          "x": -455,
+          "y": 276,
+          "size": 66,
+          "turn": -2.2,
+          "ink": "laub",
+          "bend": 0.3
+        },
+        {
+          "kind": "leaf",
+          "x": -415,
+          "y": 281,
+          "size": 70,
+          "turn": 3.6,
+          "ink": "tief",
+          "bend": 0.3
+        },
+        {
+          "kind": "leaf",
+          "x": -300,
+          "y": 286,
+          "size": 76,
+          "turn": 2.79,
+          "ink": "laub",
+          "bend": 0.3
+        },
+        {
+          "kind": "leaf",
+          "x": -330,
+          "y": 284,
+          "size": 84,
+          "turn": 3.87,
+          "ink": "oliv",
+          "bend": -0.2
+        },
+        {
+          "kind": "leaf",
+          "x": -30,
+          "y": 490,
+          "size": 130,
+          "turn": 3.58,
+          "ink": "laub",
+          "bend": 0.2
+        },
+        {
+          "kind": "berries",
+          "x": -275,
+          "y": 338,
+          "size": 38,
+          "turn": 3.23,
+          "ink": "beere"
+        },
+        {
+          "kind": "berries",
+          "x": -180,
+          "y": 455,
+          "size": 56,
+          "turn": 3.11,
+          "ink": "beere"
+        },
+        {
+          "kind": "bud",
+          "x": -505,
+          "y": 268,
+          "size": 26,
+          "turn": -1.48,
+          "ink": "rot"
+        },
+        {
+          "kind": "cup",
+          "x": -60,
+          "y": 490,
+          "size": 86,
+          "turn": 3.28,
+          "ink": "blau",
+          "repaint": true
+        },
+        {
+          "kind": "bloom",
+          "x": -50,
+          "y": 275,
+          "size": 100,
+          "ink": "rot",
+          "repaint": true
+        },
+        {
+          "kind": "corn",
+          "x": -172,
+          "y": 318,
+          "size": 56,
+          "turn": 3.49,
+          "ink": "gelb"
+        },
+        {
+          "kind": "bud",
+          "x": -385,
+          "y": 312,
+          "size": 22,
+          "turn": 3.0,
+          "ink": "mohn"
+        }
+      ],
+      "birds": [
+        {
+          "x": -385,
+          "y": 280,
+          "size": 0.86,
+          "ink": "kuckuck"
+        },
+        {
+          "x": -228,
+          "y": 286,
+          "size": -0.86,
+          "ink": "kuckuck2"
+        }
+      ]
+    },
+    {
+      "at": [0, 1],
+      "depth": 12,
+      "motifs": [
+        {
+          "kind": "fern",
+          "x": 150,
+          "y": -60,
+          "size": 860,
+          "ink": "halm",
+          "turn": -0.17,
+          "bend": -0.12
+        },
+        {
+          "kind": "fern",
+          "x": 330,
+          "y": -60,
+          "size": 610,
+          "ink": "halm",
+          "turn": 0.23,
+          "bend": 0.2
+        },
+        {
+          "kind": "fern",
+          "x": 60,
+          "y": -300,
+          "size": 470,
+          "ink": "halm",
+          "turn": -0.24,
+          "bend": -0.2
+        },
+        {
+          "kind": "fern",
+          "x": 250,
+          "y": -300,
+          "size": 540,
+          "ink": "halm",
+          "turn": 0.02,
+          "bend": 0.12
+        },
+        {
+          "kind": "fern",
+          "x": 560,
+          "y": -60,
+          "size": 400,
+          "ink": "halm",
+          "turn": 1.08,
+          "bend": -0.25
+        },
+        {
+          "kind": "fern",
+          "x": 420,
+          "y": -200,
+          "size": 265,
+          "ink": "halm",
+          "turn": 0.52,
+          "bend": 0.2
+        },
+        {
+          "kind": "stem",
+          "x": 190,
+          "y": -10,
+          "size": 680,
+          "ink": "laub",
+          "turn": -0.21,
+          "bend": 0.12
+        },
+        {
+          "kind": "stem",
+          "x": 200,
+          "y": -10,
+          "size": 599,
+          "ink": "laub",
+          "turn": 0.34,
+          "bend": -0.14
+        },
+        {
+          "kind": "stem",
+          "x": 230,
+          "y": -10,
+          "size": 404,
+          "ink": "laub",
+          "turn": 0.44,
+          "bend": 0.3
+        },
+        {
+          "kind": "stem",
+          "x": 210,
+          "y": -10,
+          "size": 789,
+          "ink": "laub",
+          "turn": -0.04,
+          "bend": 0.05
+        },
+        {
+          "kind": "stem",
+          "x": 240,
+          "y": -20,
+          "size": 486,
+          "ink": "laub",
+          "turn": 1.07,
+          "bend": 0.35
+        },
+        {
+          "kind": "stem",
+          "x": 560,
+          "y": -90,
+          "size": 290,
+          "ink": "laub",
+          "turn": 1.36,
+          "bend": 0.3
+        },
+        {
+          "kind": "curl",
+          "x": 420,
+          "y": -440,
+          "size": 160,
+          "ink": "laub",
+          "turn": 0.52,
+          "bend": 1
+        },
+        {
+          "kind": "curl",
+          "x": 70,
+          "y": -560,
+          "size": 140,
+          "ink": "laub",
+          "turn": -0.44,
+          "bend": -1
+        },
+        {
+          "kind": "curl",
+          "x": 560,
+          "y": -210,
+          "size": 150,
+          "ink": "laub",
+          "turn": 0.7,
+          "bend": 1
+        },
+        {
+          "kind": "curl",
+          "x": 268,
+          "y": -600,
+          "size": 110,
+          "ink": "laub",
+          "turn": 0.1,
+          "bend": 1
+        },
+        {
+          "kind": "curl",
+          "x": 800,
+          "y": -90,
+          "size": 110,
+          "ink": "laub",
+          "turn": 0.87,
+          "bend": 1
+        },
+        {
+          "kind": "curl",
+          "x": 690,
+          "y": -150,
+          "size": 110,
+          "ink": "laub",
+          "turn": 0.35,
+          "bend": -1
+        },
+        {
+          "kind": "spray",
+          "x": 360,
+          "y": -585,
+          "size": 70,
+          "ink": "gelb",
+          "turn": 0.75
+        },
+        {
+          "kind": "spray",
+          "x": 45,
+          "y": -770,
+          "size": 85,
+          "ink": "blaubeere",
+          "turn": -0.24
+        },
+        {
+          "kind": "spray",
+          "x": 625,
+          "y": -330,
+          "size": 105,
+          "ink": "blaubeere",
+          "turn": 0.73
+        },
+        {
+          "kind": "spray",
+          "x": 545,
+          "y": -455,
+          "size": 95,
+          "ink": "gelb",
+          "turn": 0.7
+        },
+        {
+          "kind": "spray",
+          "x": 790,
+          "y": -160,
+          "size": 80,
+          "ink": "beere",
+          "turn": 0.52
+        },
+        {
+          "kind": "leaf",
+          "x": 170,
+          "y": -520,
+          "size": 190,
+          "ink": "laub",
+          "turn": -1.08,
+          "bend": -0.3
+        },
+        {
+          "kind": "leaf",
+          "x": 235,
+          "y": -560,
+          "size": 190,
+          "ink": "tief",
+          "turn": 1.12,
+          "bend": 0.35
+        },
+        {
+          "kind": "leaf",
+          "x": 120,
+          "y": -250,
+          "size": 210,
+          "ink": "tief",
+          "turn": -1.22,
+          "bend": -0.3
+        },
+        {
+          "kind": "leaf",
+          "x": 330,
+          "y": -250,
+          "size": 270,
+          "ink": "laub",
+          "turn": 1.08,
+          "bend": 0.35
+        },
+        {
+          "kind": "leaf",
+          "x": 300,
+          "y": -120,
+          "size": 300,
+          "ink": "tief",
+          "turn": 1.36,
+          "bend": 0.3
+        },
+        {
+          "kind": "leaf",
+          "x": 90,
+          "y": -120,
+          "size": 200,
+          "ink": "laub",
+          "turn": -1.05,
+          "bend": -0.4
+        },
+        {
+          "kind": "leaf",
+          "x": 380,
+          "y": -420,
+          "size": 190,
+          "ink": "oliv",
+          "turn": 0.73,
+          "bend": -0.3
+        },
+        {
+          "kind": "leaf",
+          "x": 200,
+          "y": -640,
+          "size": 150,
+          "ink": "oliv",
+          "turn": -0.49,
+          "bend": -0.3
+        },
+        {
+          "kind": "leaf",
+          "x": 480,
+          "y": -190,
+          "size": 200,
+          "ink": "oliv",
+          "turn": 0.84,
+          "bend": 0.4
+        },
+        {
+          "kind": "leaf",
+          "x": 60,
+          "y": -420,
+          "size": 170,
+          "ink": "laub",
+          "turn": -0.61,
+          "bend": 0.3
+        },
+        {
+          "kind": "leaf",
+          "x": 260,
+          "y": -440,
+          "size": 210,
+          "ink": "laub",
+          "turn": 0.35,
+          "bend": 0.2
+        },
+        {
+          "kind": "leaf",
+          "x": 560,
+          "y": -100,
+          "size": 220,
+          "ink": "laub",
+          "turn": 1.4,
+          "bend": -0.35
+        },
+        {
+          "kind": "leaf",
+          "x": 420,
+          "y": -80,
+          "size": 190,
+          "ink": "laub",
+          "turn": 0.96,
+          "bend": 0.3
+        },
+        {
+          "kind": "leaf",
+          "x": 150,
+          "y": -90,
+          "size": 200,
+          "ink": "laub",
+          "turn": 0.26,
+          "bend": -0.2
+        },
+        {
+          "kind": "leaf",
+          "x": 690,
+          "y": -90,
+          "size": 150,
+          "ink": "tief",
+          "turn": 1.08,
+          "bend": -0.3
+        },
+        {
+          "kind": "leaf",
+          "x": 640,
+          "y": -50,
+          "size": 190,
+          "ink": "oliv",
+          "turn": 1.5,
+          "bend": 0.2
+        },
+        {
+          "kind": "leaf",
+          "x": 205,
+          "y": -700,
+          "size": 120,
+          "ink": "tief",
+          "turn": 0.45,
+          "bend": 0.3
+        },
+        {
+          "kind": "berries",
+          "x": 290,
+          "y": -762,
+          "size": 66,
+          "ink": "beere",
+          "turn": 0.1
+        },
+        {
+          "kind": "berries",
+          "x": 555,
+          "y": -275,
+          "size": 62,
+          "ink": "blaubeere",
+          "turn": 0.56
+        },
+        {
+          "kind": "bud",
+          "x": 212,
+          "y": -845,
+          "size": 60,
+          "ink": "mohn",
+          "turn": 0.03
+        },
+        {
+          "kind": "bud",
+          "x": 765,
+          "y": -135,
+          "size": 44,
+          "ink": "rot",
+          "turn": 1.08
+        },
+        {
+          "kind": "bud",
+          "x": 78,
+          "y": -755,
+          "size": 46,
+          "ink": "gelb",
+          "turn": -0.35
+        },
+        {
+          "kind": "bud",
+          "x": 885,
+          "y": -78,
+          "size": 36,
+          "ink": "gelb",
+          "turn": 1.36
+        },
+        {
+          "kind": "cup",
+          "x": 118,
+          "y": -640,
+          "size": 96,
+          "ink": "blau",
+          "turn": -0.24,
+          "repaint": true
+        },
+        {
+          "kind": "corn",
+          "x": 440,
+          "y": -520,
+          "size": 74,
+          "ink": "violett",
+          "turn": 0.52
+        },
+        {
+          "kind": "sun",
+          "x": 110,
+          "y": -170,
+          "size": 120,
+          "ink": "gelb",
+          "repaint": true
+        },
+        {
+          "kind": "corn",
+          "x": 480,
+          "y": -345,
+          "size": 92,
+          "ink": "blau",
+          "turn": 0.61,
+          "repaint": true
+        },
+        {
+          "kind": "bloom",
+          "x": 255,
+          "y": -355,
+          "size": 176,
+          "ink": "rot",
+          "repaint": true
+        },
+        {
+          "kind": "cup",
+          "x": 400,
+          "y": -150,
+          "size": 120,
+          "ink": "mohn",
+          "turn": 0.91,
+          "repaint": true
+        },
+        {
+          "kind": "berries",
+          "x": 255,
+          "y": -140,
+          "size": 66,
+          "ink": "beere",
+          "turn": 0.09
+        },
+        {
+          "kind": "bud",
+          "x": 40,
+          "y": -480,
+          "size": 46,
+          "ink": "rot",
+          "turn": -0.66
+        },
+        {
+          "kind": "bloom",
+          "x": 585,
+          "y": -92,
+          "size": 74,
+          "ink": "gelb"
+        },
+        {
+          "kind": "corn",
+          "x": 690,
+          "y": -75,
+          "size": 46,
+          "ink": "violett"
+        }
+      ]
+    },
+    {
+      "at": [1, 1],
+      "depth": 12,
+      "motifs": [
+        {
+          "kind": "fern",
+          "x": -130,
+          "y": -40,
+          "size": 680,
+          "ink": "halm",
+          "turn": 0.1,
+          "bend": 0.12
+        },
+        {
+          "kind": "fern",
+          "x": -280,
+          "y": -40,
+          "size": 560,
+          "ink": "halm",
+          "turn": -0.31,
+          "bend": -0.2
+        },
+        {
+          "kind": "fern",
+          "x": -50,
+          "y": -200,
+          "size": 420,
+          "ink": "halm",
+          "turn": 0.17,
+          "bend": 0.2
+        },
+        {
+          "kind": "fern",
+          "x": -430,
+          "y": -60,
+          "size": 380,
+          "ink": "halm",
+          "turn": -0.87,
+          "bend": 0.25
+        },
+        {
+          "kind": "fern",
+          "x": -250,
+          "y": -200,
+          "size": 460,
+          "ink": "halm",
+          "turn": -0.14,
+          "bend": -0.15
+        },
+        {
+          "kind": "stem",
+          "x": -180,
+          "y": -10,
+          "size": 509,
+          "ink": "laub",
+          "turn": -0.01,
+          "bend": 0.12
+        },
+        {
+          "kind": "stem",
+          "x": -190,
+          "y": -10,
+          "size": 399,
+          "ink": "laub",
+          "turn": -0.17,
+          "bend": -0.2
+        },
+        {
+          "kind": "stem",
+          "x": -200,
+          "y": -10,
+          "size": 310,
+          "ink": "laub",
+          "turn": -0.68,
+          "bend": -0.35
+        },
+        {
+          "kind": "stem",
+          "x": -170,
+          "y": -10,
+          "size": 399,
+          "ink": "laub",
+          "turn": 0.1,
+          "bend": 0.2
+        },
+        {
+          "kind": "stem",
+          "x": -400,
+          "y": -70,
+          "size": 309,
+          "ink": "laub",
+          "turn": -1.28,
+          "bend": -0.3
+        },
+        {
+          "kind": "curl",
+          "x": -370,
+          "y": -300,
+          "size": 140,
+          "ink": "laub",
+          "turn": -0.52,
+          "bend": -1
+        },
+        {
+          "kind": "curl",
+          "x": -60,
+          "y": -500,
+          "size": 130,
+          "ink": "laub",
+          "turn": 0.35,
+          "bend": 1
+        },
+        {
+          "kind": "curl",
+          "x": -540,
+          "y": -140,
+          "size": 130,
+          "ink": "laub",
+          "turn": -0.73,
+          "bend": -1
+        },
+        {
+          "kind": "curl",
+          "x": -650,
+          "y": -80,
+          "size": 100,
+          "ink": "laub",
+          "turn": -0.87,
+          "bend": -1
+        },
+        {
+          "kind": "spray",
+          "x": -405,
+          "y": -385,
+          "size": 90,
+          "ink": "gelb",
+          "turn": -0.59
+        },
+        {
+          "kind": "spray",
+          "x": -215,
+          "y": -540,
+          "size": 90,
+          "ink": "blaubeere",
+          "turn": -0.21
+        },
+        {
+          "kind": "spray",
+          "x": -590,
+          "y": -170,
+          "size": 85,
+          "ink": "beere",
+          "turn": -0.52
+        },
+        {
+          "kind": "leaf",
+          "x": -150,
+          "y": -330,
+          "size": 190,
+          "ink": "tief",
+          "turn": -0.87,
+          "bend": -0.35
+        },
+        {
+          "kind": "leaf",
+          "x": -130,
+          "y": -380,
+          "size": 180,
+          "ink": "laub",
+          "turn": 0.79,
+          "bend": 0.3
+        },
+        {
+          "kind": "leaf",
+          "x": -280,
+          "y": -190,
+          "size": 240,
+          "ink": "laub",
+          "turn": -1.13,
+          "bend": -0.35
+        },
+        {
+          "kind": "leaf",
+          "x": -90,
+          "y": -190,
+          "size": 200,
+          "ink": "tief",
+          "turn": 1.05,
+          "bend": 0.3
+        },
+        {
+          "kind": "leaf",
+          "x": -250,
+          "y": -90,
+          "size": 260,
+          "ink": "tief",
+          "turn": -1.36,
+          "bend": -0.3
+        },
+        {
+          "kind": "leaf",
+          "x": -190,
+          "y": -430,
+          "size": 150,
+          "ink": "oliv",
+          "turn": -0.31,
+          "bend": -0.25
+        },
+        {
+          "kind": "leaf",
+          "x": -60,
+          "y": -90,
+          "size": 190,
+          "ink": "laub",
+          "turn": 0.7,
+          "bend": 0.3
+        },
+        {
+          "kind": "leaf",
+          "x": -400,
+          "y": -110,
+          "size": 170,
+          "ink": "oliv",
+          "turn": -0.96,
+          "bend": -0.35
+        },
+        {
+          "kind": "leaf",
+          "x": -200,
+          "y": -120,
+          "size": 200,
+          "ink": "laub",
+          "turn": -0.35,
+          "bend": 0.2
+        },
+        {
+          "kind": "leaf",
+          "x": -480,
+          "y": -60,
+          "size": 180,
+          "ink": "laub",
+          "turn": -1.43,
+          "bend": 0.25
+        },
+        {
+          "kind": "leaf",
+          "x": -530,
+          "y": -90,
+          "size": 130,
+          "ink": "tief",
+          "turn": -0.87,
+          "bend": -0.3
+        },
+        {
+          "kind": "berries",
+          "x": -350,
+          "y": -430,
+          "size": 64,
+          "ink": "beere",
+          "turn": -0.38
+        },
+        {
+          "kind": "bud",
+          "x": -128,
+          "y": -560,
+          "size": 50,
+          "ink": "rot",
+          "turn": 0.1
+        },
+        {
+          "kind": "bud",
+          "x": -520,
+          "y": -215,
+          "size": 42,
+          "ink": "mohn",
+          "turn": -0.96
+        },
+        {
+          "kind": "bud",
+          "x": -745,
+          "y": -84,
+          "size": 34,
+          "ink": "blau",
+          "turn": -1.36
+        },
+        {
+          "kind": "corn",
+          "x": -62,
+          "y": -420,
+          "size": 78,
+          "ink": "gelb",
+          "turn": 0.31
+        },
+        {
+          "kind": "cup",
+          "x": -215,
+          "y": -420,
+          "size": 84,
+          "ink": "violett",
+          "turn": -0.28,
+          "repaint": true
+        },
+        {
+          "kind": "bloom",
+          "x": -130,
+          "y": -235,
+          "size": 142,
+          "ink": "mohn",
+          "repaint": true
+        },
+        {
+          "kind": "corn",
+          "x": -315,
+          "y": -285,
+          "size": 84,
+          "ink": "blau",
+          "turn": -0.52,
+          "repaint": true
+        },
+        {
+          "kind": "sun",
+          "x": -330,
+          "y": -110,
+          "size": 92,
+          "ink": "gelb"
+        },
+        {
+          "kind": "berries",
+          "x": -205,
+          "y": -95,
+          "size": 60,
+          "ink": "blaubeere",
+          "turn": -0.07
+        },
+        {
+          "kind": "bloom",
+          "x": -60,
+          "y": -75,
+          "size": 84,
+          "ink": "rot"
+        },
+        {
+          "kind": "bloom",
+          "x": -480,
+          "y": -88,
+          "size": 58,
+          "ink": "violett"
+        },
+        {
+          "kind": "corn",
+          "x": -590,
+          "y": -70,
+          "size": 36,
+          "ink": "mohn"
+        }
+      ]
+    },
+    {
+      "at": [0.5, 1],
+      "depth": 9,
+      "motifs": [
+        {
+          "kind": "fern",
+          "x": -120,
+          "y": -60,
+          "size": 290,
+          "turn": -0.5,
+          "ink": "halm",
+          "bend": -0.2
+        },
+        {
+          "kind": "fern",
+          "x": 130,
+          "y": -60,
+          "size": 270,
+          "turn": 0.55,
+          "ink": "halm",
+          "bend": 0.2
+        },
+        {
+          "kind": "fern",
+          "x": -10,
+          "y": -150,
+          "size": 250,
+          "turn": 0.12,
+          "ink": "halm",
+          "bend": 0.12
+        },
+        {
+          "kind": "stem",
+          "x": -10,
+          "y": -10,
+          "size": 190,
+          "turn": 0.05,
+          "ink": "laub",
+          "bend": 0.05
+        },
+        {
+          "kind": "stem",
+          "x": 10,
+          "y": -10,
+          "size": 240,
+          "turn": 0.75,
+          "ink": "laub",
+          "bend": 0.2
+        },
+        {
+          "kind": "stem",
+          "x": -20,
+          "y": -10,
+          "size": 240,
+          "turn": -0.75,
+          "ink": "laub",
+          "bend": -0.2
+        },
+        {
+          "kind": "curl",
+          "x": -215,
+          "y": -170,
+          "size": 90,
+          "turn": -0.5,
+          "ink": "laub",
+          "bend": -1
+        },
+        {
+          "kind": "curl",
+          "x": 235,
+          "y": -165,
+          "size": 90,
+          "turn": 0.5,
+          "ink": "laub",
+          "bend": 1
+        },
+        {
+          "kind": "spray",
+          "x": -112,
+          "y": -316,
+          "size": 56,
+          "turn": -0.3,
+          "ink": "gelb"
+        },
+        {
+          "kind": "spray",
+          "x": 100,
+          "y": -300,
+          "size": 60,
+          "turn": 0.3,
+          "ink": "blaubeere"
+        },
+        {
+          "kind": "leaf",
+          "x": -70,
+          "y": -150,
+          "size": 190,
+          "turn": -1.05,
+          "ink": "tief",
+          "bend": -0.3
+        },
+        {
+          "kind": "leaf",
+          "x": 70,
+          "y": -150,
+          "size": 190,
+          "turn": 1.05,
+          "ink": "laub",
+          "bend": 0.3
+        },
+        {
+          "kind": "leaf",
+          "x": -60,
+          "y": -90,
+          "size": 250,
+          "turn": -1.35,
+          "ink": "laub",
+          "bend": -0.25
+        },
+        {
+          "kind": "leaf",
+          "x": 60,
+          "y": -90,
+          "size": 250,
+          "turn": 1.35,
+          "ink": "tief",
+          "bend": 0.25
+        },
+        {
+          "kind": "leaf",
+          "x": -62,
+          "y": -262,
+          "size": 110,
+          "turn": -0.55,
+          "ink": "oliv",
+          "bend": -0.3
+        },
+        {
+          "kind": "leaf",
+          "x": 58,
+          "y": -265,
+          "size": 110,
+          "turn": 0.5,
+          "ink": "tief",
+          "bend": 0.3
+        },
+        {
+          "kind": "leaf",
+          "x": -245,
+          "y": -60,
+          "size": 95,
+          "turn": -1.3,
+          "ink": "oliv",
+          "bend": 0.2
+        },
+        {
+          "kind": "leaf",
+          "x": 250,
+          "y": -60,
+          "size": 85,
+          "turn": 1.3,
+          "ink": "oliv",
+          "bend": -0.2
+        },
+        {
+          "kind": "berries",
+          "x": 176,
+          "y": -240,
+          "size": 38,
+          "turn": 0.4,
+          "ink": "beere"
+        },
+        {
+          "kind": "bud",
+          "x": -168,
+          "y": -262,
+          "size": 32,
+          "turn": -0.45,
+          "ink": "mohn"
+        },
+        {
+          "kind": "bud",
+          "x": 24,
+          "y": -340,
+          "size": 32,
+          "turn": 0.08,
+          "ink": "gelb"
+        },
+        {
+          "kind": "cup",
+          "x": -140,
+          "y": -196,
+          "size": 68,
+          "turn": -0.35,
+          "ink": "blau",
+          "repaint": true
+        },
+        {
+          "kind": "corn",
+          "x": 128,
+          "y": -190,
+          "size": 62,
+          "turn": 0.3,
+          "ink": "violett"
+        },
+        {
+          "kind": "sun",
+          "x": -215,
+          "y": -112,
+          "size": 68,
+          "ink": "gelb"
+        },
+        {
+          "kind": "bloom",
+          "x": 222,
+          "y": -112,
+          "size": 64,
+          "ink": "gelb"
+        },
+        {
+          "kind": "bloom",
+          "x": -5,
+          "y": -205,
+          "size": 112,
+          "ink": "rot",
+          "repaint": true
+        },
+        {
+          "kind": "corn",
+          "x": -112,
+          "y": -88,
+          "size": 46,
+          "ink": "mohn"
+        },
+        {
+          "kind": "berries",
+          "x": 118,
+          "y": -84,
+          "size": 42,
+          "ink": "blaubeere"
+        }
+      ]
+    }
+  ]
+}

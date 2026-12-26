@@ -1,0 +1,975 @@
+Fonts in G-Aesthetics themes
+
+Each file is listed as <theme>/<file>; the published file name also carries a hash.
+The full license of each font is in the text file named next to it, in this folder.
+
+acidbluete/logo.woff2: Sonsie One, OFL-1.1, licenses/sonsieone.txt
+  Copyright (c) 2011 by Sorkin Type Co (www.sorkintype.com), with Reserved Font Names "Sonsie" and "Sonsie One"
+  Unmodified copy of @fontsource/sonsie-one@5.3.1/files/sonsie-one-latin-400-normal.woff2
+
+acidbluete/text.woff2: Chakra Petch, OFL-1.1, licenses/chakrapetch.txt
+  Copyright 2018 The Chakra Petch Project Authors (https://github.com/m4rc1e/Chakra-Petch.git)
+  May differ from the original font (subset, renamed or redrawn)
+
+americana_diner/logo.woff2: Yellowtail, Apache-2.0, licenses/yellowtail.txt
+  Copyright (c) 2011 by Brian J. Bonislawsky DBA Astigmatic (AOETI). All rights reserved.
+  May differ from the original font (subset, renamed or redrawn)
+
+americana_diner/strong.woff2: Jost, OFL-1.1, licenses/jost.txt
+  Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type)
+  May differ from the original font (subset, renamed or redrawn)
+
+americana_diner/text.woff2: Jost, OFL-1.1, licenses/jost.txt
+  Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type)
+  May differ from the original font (subset, renamed or redrawn)
+
+arcade/logo.woff2: Bungee, OFL-1.1, licenses/bungee.txt
+  Copyright 2023 The Bungee Project Authors (https://github.com/djrrb/Bungee)
+  May differ from the original font (subset, renamed or redrawn)
+
+arcade/text.woff2: Rubik, OFL-1.1, licenses/rubik.txt
+  Copyright 2015 The Rubik Project Authors (https://github.com/googlefonts/rubik)
+  May differ from the original font (subset, renamed or redrawn)
+
+art_deco/logo.woff2: Limelight, OFL-1.1, licenses/limelight.txt
+  Copyright (c) 2011 by Sorkin Type Co (www.sorkintype.com), with Reserved Font Name "Limelight".
+  May differ from the original font (subset, renamed or redrawn)
+
+art_deco/text.woff2: Josefin Sans, OFL-1.1, licenses/josefinsans.txt
+  Copyright 2010 The Josefin Sans Project Authors (https://github.com/ThomasJockin/JosefinSansFont-master), with Reserved Font Name "Josefin Sans".
+  May differ from the original font (subset, renamed or redrawn)
+
+autumn/logo.woff2: Young Serif, OFL-1.1, licenses/youngserif.txt
+  Copyright 2023 The Young Serif Project Authors (https://github.com/noirblancrouge/YoungSerif)
+  May differ from the original font (subset, renamed or redrawn)
+
+autumn/text.woff2: Bitter, OFL-1.1, licenses/bitter.txt
+  Copyright 2011 The Bitter Project Authors (https://github.com/solmatas/BitterPro) with Reserved Font Name "Bitter Pro".
+  May differ from the original font (subset, renamed or redrawn)
+
+balletcore/logo.woff2: Petit Formal Script, OFL-1.1, licenses/petitformalscript.txt
+  Copyright (c) 2011, Pablo Impallari (www.impallari.com|impallari@gmail.com), Copyright (c) 2011, Brenda Gallo. (gbrenda1987@gmail.com), Copyright (c) 2011, Rodrigo Fuenzalida (www.rfuenzalida.com|hello@rfuenzalida.com), with Reserved Font Name Petit Formal Script.
+  Unmodified copy of @fontsource/petit-formal-script@5.3.1/files/petit-formal-script-latin-400-normal.woff2
+
+balletcore/text.woff2: Tenor Sans, OFL-1.1, licenses/tenorsans.txt
+  Copyright (c) 2011, Denis Masharov <denis.masharov@gmail.com>, with Reserved Font Name "Tenor", "Tenor Sans".
+  Unmodified copy of @fontsource/tenor-sans@5.3.1/files/tenor-sans-latin-400-normal.woff2
+
+blasenwelt/logo.woff2: Quicksand, OFL-1.1, licenses/quicksand.txt
+  Copyright 2011 The Quicksand Project Authors (https://github.com/andrew-paglinawan/QuicksandFamily), with Reserved Font Name “Quicksand”.
+  May differ from the original font (subset, renamed or redrawn)
+
+blasenwelt/text.woff2: Open Sans, OFL-1.1, licenses/opensans.txt
+  Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)
+  May differ from the original font (subset, renamed or redrawn)
+
+bloomcore/figtree.woff2: Figtree, OFL-1.1, licenses/figtree.txt
+  Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)
+  May differ from the original font (subset, renamed or redrawn)
+
+bloomcore/laila.woff2: Laila, OFL-1.1, licenses/laila.txt
+  Copyright (c) 2014, Indian Type Foundry (info@indiantypefoundry.com).
+  May differ from the original font (subset, renamed or redrawn)
+
+bonbonlack/logo.woff2: Molle, OFL-1.1, licenses/molle.txt
+  Copyright (c) 2012 by Sorkin Type Co (www.sorkintype.com), with Reserved Font Name "Molle"
+  Unmodified copy of @fontsource/molle@5.3.1/files/molle-latin-400-italic.woff2
+
+bonbonlack/text-fett.woff2: Saira Semi Condensed, OFL-1.1, licenses/sairasemicondensed.txt
+  Copyright 2016 The Saira Project Authors (omnibus.type@gmail.com), with reserved font name "Saira".
+  Unmodified copy of @fontsource/saira-semi-condensed@5.3.1/files/saira-semi-condensed-latin-600-normal.woff2
+
+bonbonlack/text.woff2: Saira Semi Condensed, OFL-1.1, licenses/sairasemicondensed.txt
+  Copyright 2016 The Saira Project Authors (omnibus.type@gmail.com), with reserved font name "Saira".
+  Unmodified copy of @fontsource/saira-semi-condensed@5.3.1/files/saira-semi-condensed-latin-400-normal.woff2
+
+boxenwand/logo.woff2: Monoton, OFL-1.1, licenses/monoton.txt
+  Copyright (c) 2011 by vernon adams (vern@newtypography.co.uk), with Reserved Font Names "Monoton"
+  May differ from the original font (subset, renamed or redrawn)
+
+boxenwand/text.woff2: Archivo, OFL-1.1, licenses/archivo.txt
+  Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+  May differ from the original font (subset, renamed or redrawn)
+
+bugcore/logo.woff2: Gloock, OFL-1.1, licenses/gloock.txt
+  Copyright 2022 The Gloock Project Authors (https://github.com/duartp/gloock)
+  May differ from the original font (subset, renamed or redrawn)
+
+bugcore/schild.woff2: Spectral, OFL-1.1, licenses/spectral.txt
+  Copyright 2017 The Spectral Project Authors (https://github.com/productiontype/Spectral)
+  May differ from the original font (subset, renamed or redrawn)
+
+bugcore/text.woff2: Spectral, OFL-1.1, licenses/spectral.txt
+  Copyright 2017 The Spectral Project Authors (https://github.com/productiontype/Spectral)
+  May differ from the original font (subset, renamed or redrawn)
+
+chrom/geist.woff2: Geist, OFL-1.1, licenses/geist.txt
+  Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)
+  May differ from the original font (subset, renamed or redrawn)
+
+chrom/unbounded.woff2: Unbounded, OFL-1.1, licenses/unbounded.txt
+  Copyright 2022 The Unbounded Project Authors (https://github.com/googlefonts/unbounded)
+  May differ from the original font (subset, renamed or redrawn)
+
+cinema/logo.woff2: Yesteryear, OFL-1.1, licenses/yesteryear.txt
+  Copyright (c) 2011 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved Font Names "Yesteryear"
+  May differ from the original font (subset, renamed or redrawn)
+
+cinema/text.woff2: Oswald, OFL-1.1, licenses/oswald.txt
+  Copyright 2016 The Oswald Project Authors (https://github.com/googlefonts/OswaldFont)
+  May differ from the original font (subset, renamed or redrawn)
+
+cloudcore/logo.woff2: Urbanist, OFL-1.1, licenses/urbanist.txt
+  Copyright 2021 The Urbanist Project Authors (https://github.com/coreyhu/Urbanist)
+  May differ from the original font (subset, renamed or redrawn)
+
+cloudcore/text.woff2: Figtree, OFL-1.1, licenses/figtree.txt
+  Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)
+  May differ from the original font (subset, renamed or redrawn)
+
+coconut_girl/logo.woff2: Sansita Swashed, OFL-1.1, licenses/sansitaswashed.txt
+  Copyright 2020 The Sansita Swashed Project Authors (https://github.com/Omnibus-Type/Sansita-Swashed)
+  May differ from the original font (subset, renamed or redrawn)
+
+coconut_girl/text.woff2: Baloo 2, OFL-1.1, licenses/baloo2.txt
+  Copyright 2019 The Baloo 2 Project Authors (https://github.com/EkType/Baloo2)
+  May differ from the original font (subset, renamed or redrawn)
+
+cottagecore/logo.woff2: Young Serif, OFL-1.1, licenses/youngserif.txt
+  Copyright 2023 The Young Serif Project Authors (https://github.com/noirblancrouge/YoungSerif)
+  May differ from the original font (subset, renamed or redrawn)
+
+cottagecore/text.woff2: Averia Serif Libre, OFL-1.1, licenses/averiaseriflibre.txt
+  Copyright (c) 2011, Dan Sayers (i@iotic.com), with Reserved Font Name 'Averia' and 'Averia Libre'.
+  May differ from the original font (subset, renamed or redrawn)
+
+cyberpunk/logo.woff2: Chakra Petch, OFL-1.1, licenses/chakrapetch.txt
+  Copyright 2018 The Chakra Petch Project Authors (https://github.com/m4rc1e/Chakra-Petch.git)
+  May differ from the original font (subset, renamed or redrawn)
+
+cyberpunk/text.woff2: Chakra Petch, OFL-1.1, licenses/chakrapetch.txt
+  Copyright 2018 The Chakra Petch Project Authors (https://github.com/m4rc1e/Chakra-Petch.git)
+  May differ from the original font (subset, renamed or redrawn)
+
+cyber_renaissance/text.woff2: Rosario, OFL-1.1, licenses/rosario.txt
+  Copyright 2019 The Rosario Project Authors (https://github.com/Omnibus-Type/Rosario)
+  May differ from the original font (subset, renamed or redrawn)
+
+cyber_renaissance/titel.woff2: Cormorant Unicase, OFL-1.1, licenses/cormorantunicase.txt
+  Copyright 2015 the Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)
+  May differ from the original font (subset, renamed or redrawn)
+
+dark_academia/logo.woff2: IM FELL Double Pica, OFL-1.1, licenses/imfelldoublepica.txt
+  Copyright (c) 2010, Igino Marini (mail@iginomarini.com)
+  Unmodified copy of @fontsource/im-fell-double-pica@5.3.1/files/im-fell-double-pica-latin-400-normal.woff2
+
+dark_academia/text.woff2: EB Garamond, OFL-1.1, licenses/ebgaramond.txt
+  Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12)
+  May differ from the original font (subset, renamed or redrawn)
+
+dark_athletic/logo.woff2: Anton, OFL-1.1, licenses/anton.txt
+  Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git)
+  May differ from the original font (subset, renamed or redrawn)
+
+dark_athletic/text-fett.woff2: Barlow, OFL-1.1, licenses/barlow.txt
+  Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+  May differ from the original font (subset, renamed or redrawn)
+
+dark_athletic/text.woff2: Barlow, OFL-1.1, licenses/barlow.txt
+  Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+  May differ from the original font (subset, renamed or redrawn)
+
+dark_fantasy/logo.woff2: New Rocker, OFL-1.1, licenses/newrocker.txt
+  Copyright (c) 2011, Pablo Impallari (www.impallari.com|impallari@gmail.com), Copyright (c) 2011, Brenda Gallo (gbrenda1987@gmail.com), Copyright (c) 2011, Rodrigo Fuenzalida (www.rfuenzalida.com|hello@rfuenzalida.com), with Reserved Font Name 'New Rocker'
+  May differ from the original font (subset, renamed or redrawn)
+
+dark_fantasy/text.woff2: Texturina, OFL-1.1, licenses/texturina.txt
+  Copyright 2020 The Texturina Project Authors (https://github.com/Omnibus-Type/Texturina)
+  May differ from the original font (subset, renamed or redrawn)
+
+datamosh/logo.woff2: Bricolage Grotesque, OFL-1.1, licenses/bricolagegrotesque.txt
+  Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage)
+  May differ from the original font (subset, renamed or redrawn)
+
+datamosh/text.woff2: Bricolage Grotesque, OFL-1.1, licenses/bricolagegrotesque.txt
+  Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage)
+  May differ from the original font (subset, renamed or redrawn)
+
+deep_sea/logo.woff2: Gruppo, OFL-1.1, licenses/gruppo.txt
+  Copyright 2010 The Gruppo Project Authors (https://github.com/googlefonts/GruppoFont)
+  May differ from the original font (subset, renamed or redrawn)
+
+deep_sea/text.woff2: Barlow, OFL-1.1, licenses/barlow.txt
+  Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+  May differ from the original font (subset, renamed or redrawn)
+
+dornenlinie/gotisch.woff2: Grenze Gotisch, OFL-1.1, licenses/grenzegotisch.txt
+  Copyright 2020 The Grenze Gotisch Project Authors (https://github.com/Omnibus-Type/Grenze-Gotisch)
+  May differ from the original font (subset, renamed or redrawn)
+
+dornenlinie/grenze.woff2: Grenze, OFL-1.1, licenses/grenze.txt
+  Copyright 2019, The Grenze Project Authors (https://github.com/Omnibus-Type/Grenze)
+  May differ from the original font (subset, renamed or redrawn)
+
+dreamcore/logo.woff2: Tilt Neon, OFL-1.1, licenses/tiltneon.txt
+  Copyright 2019 The Tilt Project Authors (https://github.com/googlefonts/Tilt-Fonts)
+  May differ from the original font (subset, renamed or redrawn)
+
+dreamcore/text.woff2: Rubik, OFL-1.1, licenses/rubik.txt
+  Copyright 2015 The Rubik Project Authors (https://github.com/googlefonts/rubik)
+  May differ from the original font (subset, renamed or redrawn)
+
+endlosband/logo.woff2: Anybody, OFL-1.1, licenses/anybody.txt
+  Copyright 2020 The Anybody Project Authors (https://github.com/Etcetera-Type-Co/Anybody)
+  May differ from the original font (subset, renamed or redrawn)
+
+endlosband/text.woff2: Anybody, OFL-1.1, licenses/anybody.txt
+  Copyright 2020 The Anybody Project Authors (https://github.com/Etcetera-Type-Co/Anybody)
+  May differ from the original font (subset, renamed or redrawn)
+
+farbnebel/geist.woff2: Geist, OFL-1.1, licenses/geist.txt
+  Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)
+  May differ from the original font (subset, renamed or redrawn)
+
+farbwolken/logo.woff2: Fraunces, OFL-1.1, licenses/fraunces.txt
+  Copyright 2018 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces)
+  May differ from the original font (subset, renamed or redrawn)
+
+farbwolken/text.woff2: Fraunces, OFL-1.1, licenses/fraunces.txt
+  Copyright 2018 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces)
+  May differ from the original font (subset, renamed or redrawn)
+
+feenstaub/logo.woff2: Kalnia Glaze, OFL-1.1, licenses/kalniaglaze.txt
+  Copyright 2022 The Kalnia Glaze Project Authors (https://github.com/fridamedrano/Kalnia-Glaze)
+  May differ from the original font (subset, renamed or redrawn)
+
+feenstaub/text.woff2: Instrument Serif, OFL-1.1, licenses/instrumentserif.txt
+  Copyright 2022 The Instrument Serif Project Authors (https://github.com/Instrument/instrument-serif)
+  May differ from the original font (subset, renamed or redrawn)
+
+fenstergarten/caprasimo.woff2: Caprasimo, OFL-1.1, licenses/caprasimo.txt
+  Copyright 2023 The Caprasimo Project Authors (https://github.com/docrepair-fonts/caprasimo-fonts).
+  May differ from the original font (subset, renamed or redrawn)
+
+fenstergarten/text.woff2: PT Sans Caption, OFL-1.1, licenses/ptsanscaption.txt
+  Copyright (c) 2010, ParaType Ltd. (http://www.paratype.com/public), with Reserved Font Names "PT Sans" and "ParaType".
+  Unmodified copy of @fontsource/pt-sans-caption@5.3.1/files/pt-sans-caption-latin-400-normal.woff2
+
+finsternis/logo.woff2: Poiret One, OFL-1.1, licenses/poiretone.txt
+  Copyright 2011 The Poiret One Project Authors (https://github.com/alexeiva/poiretone)
+  May differ from the original font (subset, renamed or redrawn)
+
+finsternis/text.woff2: Jost, OFL-1.1, licenses/jost.txt
+  Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type)
+  May differ from the original font (subset, renamed or redrawn)
+
+fliesenmeer/fett.woff2: Alegreya Sans, OFL-1.1, licenses/alegreyasans.txt
+  Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)
+  May differ from the original font (subset, renamed or redrawn)
+
+fliesenmeer/logo.woff2: Yeseva One, OFL-1.1, licenses/yesevaone.txt
+  Copyright 2012 The Yeseva One Project Authors (lemonad@jovanny.ru), with Reserved Font Name "Yeseva".
+  May differ from the original font (subset, renamed or redrawn)
+
+fliesenmeer/text.woff2: Alegreya Sans, OFL-1.1, licenses/alegreyasans.txt
+  Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)
+  May differ from the original font (subset, renamed or redrawn)
+
+folklore/logo.woff2: Almendra, OFL-1.1, licenses/almendra.txt
+  Copyright (c) 2011-2012, Ana Sanfelippo (anasanfe@gmail.com), with Reserved Font Name 'Almendra'
+  Unmodified copy of @fontsource/almendra@5.3.1/files/almendra-latin-700-normal.woff2
+
+folklore/text.woff2: Alegreya, OFL-1.1, licenses/alegreya.txt
+  Copyright 2011 The Alegreya Project Authors (https://github.com/huertatipografica/Alegreya)
+  May differ from the original font (subset, renamed or redrawn)
+
+formenmobile/jost.woff2: Jost, OFL-1.1, licenses/jost.txt
+  Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type)
+  May differ from the original font (subset, renamed or redrawn)
+
+glaskugeln/outfit.woff2: Outfit, OFL-1.1, licenses/outfit.txt
+  Copyright 2021 The Outfit Project Authors (https://github.com/Outfitio/Outfit-Fonts)
+  May differ from the original font (subset, renamed or redrawn)
+
+glassmorphism/logo.woff2: original drawing by G-Aesthetics
+
+glassmorphism/text.woff2: Figtree, OFL-1.1, licenses/figtree.txt
+  Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)
+  May differ from the original font (subset, renamed or redrawn)
+
+glitch_art/logo.woff2: Familjen Grotesk, OFL-1.1, licenses/familjengrotesk.txt
+  Copyright 2021 The Familjen Grotesk Project Authors (https://github.com/Familjen-Sthlm/Familjen-Grotesk)
+  May differ from the original font (subset, renamed or redrawn)
+
+glitch_art/text.woff2: Familjen Grotesk, OFL-1.1, licenses/familjengrotesk.txt
+  Copyright 2021 The Familjen Grotesk Project Authors (https://github.com/Familjen-Sthlm/Familjen-Grotesk)
+  May differ from the original font (subset, renamed or redrawn)
+
+goldrauch/bodoni.woff2: Bodoni Moda, OFL-1.1, licenses/bodonimoda.txt
+  Copyright 2020 The Bodoni Moda Project Authors (https://github.com/indestructible-type/Bodoni)
+  May differ from the original font (subset, renamed or redrawn)
+
+gothic_lolita/logo.woff2: Elsie Swash Caps, OFL-1.1, licenses/elsieswashcaps.txt
+  Copyright (c) 2010-2012, Alejandro Inler (alejandroinler@gmail.com), with Reserved Font Name 'Elsie'
+  Unmodified copy of @fontsource/elsie-swash-caps@5.3.1/files/elsie-swash-caps-latin-400-normal.woff2
+
+gothic_lolita/text.woff2: Libre Caslon Text, OFL-1.1, licenses/librecaslontext.txt
+  Copyright 2018 The Libre Caslon Text Project Authors (https://github.com/thundernixon/Libre-Caslon)
+  May differ from the original font (subset, renamed or redrawn)
+
+herbarium/alegreya.woff2: Alegreya, OFL-1.1, licenses/alegreya.txt
+  Copyright 2011 The Alegreya Project Authors (https://github.com/huertatipografica/Alegreya)
+  May differ from the original font (subset, renamed or redrawn)
+
+herbarium/fell.woff2: IM FELL French Canon, OFL-1.1, licenses/imfellfrenchcanon.txt
+  Copyright (c) 2010, Igino Marini (mail@iginomarini.com)
+  May differ from the original font (subset, renamed or redrawn)
+
+high_fantasy/logo.woff2: Cormorant Upright, OFL-1.1, licenses/cormorantupright.txt
+  Copyright (c) 2015, Christian Thalmann and the Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)
+  May differ from the original font (subset, renamed or redrawn)
+
+high_fantasy/text.woff2: Alegreya, OFL-1.1, licenses/alegreya.txt
+  Copyright 2011 The Alegreya Project Authors (https://github.com/huertatipografica/Alegreya)
+  May differ from the original font (subset, renamed or redrawn)
+
+himmelsrad/marcellus.woff2: Marcellus, OFL-1.1, licenses/marcellus.txt
+  Copyright (c) 2012, Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved Font Names "Marcellus"
+  Unmodified copy of @fontsource/marcellus@5.3.1/files/marcellus-latin-400-normal.woff2
+
+holzschnittnacht/logo.woff2: Londrina Solid, OFL-1.1, licenses/londrinasolid.txt
+  Copyright 2011 The Londrina Solid Authors (https://github.com/marcelommp/Londrina-Typeface), with Reserved Font Name "Londrina Solid”
+  May differ from the original font (subset, renamed or redrawn)
+
+holzschnittnacht/text.woff2: Archivo, OFL-1.1, licenses/archivo.txt
+  Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+  May differ from the original font (subset, renamed or redrawn)
+
+icecore/logo.woff2: Tilt Prism, OFL-1.1, licenses/tiltprism.txt
+  Copyright 2019 The Tilt Project Authors (https://github.com/googlefonts/Tilt-Fonts)
+  May differ from the original font (subset, renamed or redrawn)
+
+icecore/text.woff2: Tektur, OFL-1.1, licenses/tektur.txt
+  Copyright 2023 The Tektur Project Authors (https://www.github.com/hyvyys/Tektur)
+  May differ from the original font (subset, renamed or redrawn)
+
+junglecore/logo.woff2: Chonburi, OFL-1.1, licenses/chonburi.txt
+  Copyright (c) 2015, Cadson Demak (info@cadsondemak.com)
+  May differ from the original font (subset, renamed or redrawn)
+
+junglecore/text.woff2: Overlock, OFL-1.1, licenses/overlock.txt
+  Copyright (c) 2011, Dario Manuel Muhafara (http://www.tipo.net.ar), with Reserved Font Names "Overlock" "Overlock SC"
+  May differ from the original font (subset, renamed or redrawn)
+
+kathedrale/serif.woff2: Instrument Serif, OFL-1.1, licenses/instrumentserif.txt
+  Copyright 2022 The Instrument Serif Project Authors (https://github.com/Instrument/instrument-serif)
+  May differ from the original font (subset, renamed or redrawn)
+
+kinderzimmer/logo.woff2: Sixtyfour Convergence, OFL-1.1, licenses/sixtyfourconvergence.txt
+  Copyright 2021 The Sixtyfour Project Authors (https://github.com/jenskutilek/homecomputer-fonts)
+  May differ from the original font (subset, renamed or redrawn)
+
+kinderzimmer/osd.woff2: Sixtyfour Convergence, OFL-1.1, licenses/sixtyfourconvergence.txt
+  Copyright 2021 The Sixtyfour Project Authors (https://github.com/jenskutilek/homecomputer-fonts)
+  May differ from the original font (subset, renamed or redrawn)
+
+kinderzimmer/text.woff2: Golos Text, OFL-1.1, licenses/golostext.txt
+  Copyright 2019 The Golos Text Project Authors (https://github.com/googlefonts/golos-text)
+  May differ from the original font (subset, renamed or redrawn)
+
+klangsand/logo.woff2: Archivo, OFL-1.1, licenses/archivo.txt
+  Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+  May differ from the original font (subset, renamed or redrawn)
+
+klangsand/text.woff2: Archivo, OFL-1.1, licenses/archivo.txt
+  Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+  May differ from the original font (subset, renamed or redrawn)
+
+koiteich/logo.woff2: Fraunces, OFL-1.1, licenses/fraunces.txt
+  Copyright 2018 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces)
+  May differ from the original font (subset, renamed or redrawn)
+
+koiteich/text.woff2: Zen Kaku Gothic New, OFL-1.1, licenses/zenkakugothicnew.txt
+  Copyright 2022 The Zen Kaku Gothic Project Authors (https://github.com/googlefonts/zen-kakugothic)
+  May differ from the original font (subset, renamed or redrawn)
+
+lackfluss/tafel.woff2: Phudu, OFL-1.1, licenses/phudu.txt
+  Copyright 2022 The Phudu Project Authors (https://github.com/duongtrtype/DTPhudu)
+  May differ from the original font (subset, renamed or redrawn)
+
+lackfluss/text.woff2: Archivo, OFL-1.1, licenses/archivo.txt
+  Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+  May differ from the original font (subset, renamed or redrawn)
+
+lasernacht/logo.woff2: Archivo, OFL-1.1, licenses/archivo.txt
+  Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+  May differ from the original font (subset, renamed or redrawn)
+
+lasernacht/text.woff2: Archivo, OFL-1.1, licenses/archivo.txt
+  Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+  May differ from the original font (subset, renamed or redrawn)
+
+lasterkunst/logo.woff2: Shrikhand, OFL-1.1, licenses/shrikhand.txt
+  Copyright (c) 2015 Jonny Pinhorn (jonpinhorn.typedesign@gmail.com)
+  May differ from the original font (subset, renamed or redrawn)
+
+lasterkunst/text.woff2: Baloo 2, OFL-1.1, licenses/baloo2.txt
+  Copyright 2019 The Baloo 2 Project Authors (https://github.com/EkType/Baloo2)
+  May differ from the original font (subset, renamed or redrawn)
+
+leuchtbucht/logo.woff2: Fraunces, OFL-1.1, licenses/fraunces.txt
+  Copyright 2018 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces)
+  May differ from the original font (subset, renamed or redrawn)
+
+leuchtbucht/text.woff2: Figtree, OFL-1.1, licenses/figtree.txt
+  Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)
+  May differ from the original font (subset, renamed or redrawn)
+
+lichtatem/forum.woff2: Forum, OFL-1.1, licenses/forum.txt
+  Copyright (c) 2011, Denis Masharov <denis.masharov@gmail.com>, with Reserved Font Name "Forum".
+  Unmodified copy of @fontsource/forum@5.3.1/files/forum-latin-400-normal.woff2
+
+lichtatem/italiana.woff2: Italiana, OFL-1.1, licenses/italiana.txt
+  Copyright (c) 2011, Santiago Orozco (hi@typemade.mx), with Reserved Font Name "Italiana".
+  Unmodified copy of @fontsource/italiana@5.3.1/files/italiana-latin-400-normal.woff2
+
+lichtermeer/logo.woff2: Fredoka, OFL-1.1, licenses/fredoka.txt
+  Copyright 2016 The Fredoka Project Authors (https://github.com/hafontia/Fredoka-One)
+  May differ from the original font (subset, renamed or redrawn)
+
+lichtermeer/text.woff2: Fredoka, OFL-1.1, licenses/fredoka.txt
+  Copyright 2016 The Fredoka Project Authors (https://github.com/hafontia/Fredoka-One)
+  May differ from the original font (subset, renamed or redrawn)
+
+light_academia/logo.woff2: Cormorant Garamond, OFL-1.1, licenses/cormorantgaramond.txt
+  Copyright 2015 the Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)
+  May differ from the original font (subset, renamed or redrawn)
+
+light_academia/text.woff2: EB Garamond, OFL-1.1, licenses/ebgaramond.txt
+  Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12)
+  May differ from the original font (subset, renamed or redrawn)
+
+liminal/logo.woff2: Philosopher, OFL-1.1, licenses/philosopher.txt
+  Copyright 2011 The Philosopher Project Authors (https://github.com/alexeiva/philosopher)
+  May differ from the original font (subset, renamed or redrawn)
+
+liminal/text.woff2: Public Sans, OFL-1.1, licenses/publicsans.txt
+  Copyright 2015 The Public Sans Project Authors (https://github.com/uswds/public-sans)
+  May differ from the original font (subset, renamed or redrawn)
+
+low_poly/logo.woff2: Outfit, OFL-1.1, licenses/outfit.txt
+  Copyright 2021 The Outfit Project Authors (https://github.com/Outfitio/Outfit-Fonts)
+  May differ from the original font (subset, renamed or redrawn)
+
+low_poly/text.woff2: Outfit, OFL-1.1, licenses/outfit.txt
+  Copyright 2021 The Outfit Project Authors (https://github.com/Outfitio/Outfit-Fonts)
+  May differ from the original font (subset, renamed or redrawn)
+
+lunarpunk/logo.woff2: Metamorphous, OFL-1.1, licenses/metamorphous.txt
+  Copyright (c) 2011-2012 by Sorkin Type Co (www.sorkintype.com), with Reserved Font Name "Metamorphous".
+  May differ from the original font (subset, renamed or redrawn)
+
+lunarpunk/text-400.woff2: Philosopher, OFL-1.1, licenses/philosopher.txt
+  Copyright 2011 The Philosopher Project Authors (https://github.com/alexeiva/philosopher)
+  May differ from the original font (subset, renamed or redrawn)
+
+lunarpunk/text-700.woff2: Philosopher, OFL-1.1, licenses/philosopher.txt
+  Copyright 2011 The Philosopher Project Authors (https://github.com/alexeiva/philosopher)
+  May differ from the original font (subset, renamed or redrawn)
+
+magmacore/glyphic.woff2: Faculty Glyphic, OFL-1.1, licenses/facultyglyphic.txt
+  Copyright 2024 The Faculty Glyphic Project Authors (https://github.com/DylanYoungKoto/FacultyGlyphic)
+  May differ from the original font (subset, renamed or redrawn)
+
+maximalism/logo.woff2: Rozha One, OFL-1.1, licenses/rozhaone.txt
+  Copyright (c) 2014, Indian Type Foundry (info@indiantypefoundry.com).
+  May differ from the original font (subset, renamed or redrawn)
+
+maximalism/text-fett.woff2: Alegreya Sans, OFL-1.1, licenses/alegreyasans.txt
+  Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)
+  May differ from the original font (subset, renamed or redrawn)
+
+maximalism/text.woff2: Alegreya Sans, OFL-1.1, licenses/alegreyasans.txt
+  Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)
+  May differ from the original font (subset, renamed or redrawn)
+
+memphis/logo.woff2: Dela Gothic One, OFL-1.1, licenses/delagothicone.txt
+  Copyright 2020 The Dela Gothic Project Authors (https://github.com/syakuzen/DelaGothic)
+  May differ from the original font (subset, renamed or redrawn)
+
+memphis/text.woff2: Lexend, OFL-1.1, licenses/lexend.txt
+  Copyright 2018 The Lexend Project Authors (https://github.com/googlefonts/lexend), with Reserved Font Name “RevReading Lexend”.
+  May differ from the original font (subset, renamed or redrawn)
+
+mermaidcore/logo.woff2: Elsie Swash Caps, OFL-1.1, licenses/elsieswashcaps.txt
+  Copyright (c) 2010-2012, Alejandro Inler (alejandroinler@gmail.com), with Reserved Font Name 'Elsie'
+  May differ from the original font (subset, renamed or redrawn)
+
+mermaidcore/text.woff2: Overlock, OFL-1.1, licenses/overlock.txt
+  Copyright (c) 2011, Dario Manuel Muhafara (http://www.tipo.net.ar), with Reserved Font Names "Overlock" "Overlock SC"
+  Unmodified copy of @fontsource/overlock@5.3.1/files/overlock-latin-700-normal.woff2
+
+mid_century/logo.woff2: Besley, OFL-1.1, licenses/besley.txt
+  Copyright 2020 The Besley Project Authors (https://github.com/indestructible-type/Besley)
+  May differ from the original font (subset, renamed or redrawn)
+
+mid_century/text.woff2: Albert Sans, OFL-1.1, licenses/albertsans.txt
+  Copyright 2021 The Albert Sans Project Authors (https://github.com/usted/Albert-Sans)
+  May differ from the original font (subset, renamed or redrawn)
+
+motorsport/logo.woff2: Saira Stencil One, OFL-1.1, licenses/sairastencilone.txt
+  Copyright 2019 The Saira Stencil Project Authors (https://github.com/Omnibus-Type/Saira/SairaStencil)
+  May differ from the original font (subset, renamed or redrawn)
+
+motorsport/text.woff2: Saira Semi Condensed, OFL-1.1, licenses/sairasemicondensed.txt
+  Copyright 2016 The Saira Project Authors (omnibus.type@gmail.com), with reserved font name "Saira".
+  May differ from the original font (subset, renamed or redrawn)
+
+nachtfahrt/logo.woff2: Archivo, OFL-1.1, licenses/archivo.txt
+  Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+  May differ from the original font (subset, renamed or redrawn)
+
+nachtfahrt/text.woff2: Archivo, OFL-1.1, licenses/archivo.txt
+  Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+  May differ from the original font (subset, renamed or redrawn)
+
+neoclassical/cinzel.woff2: Cinzel, OFL-1.1, licenses/cinzel.txt
+  Copyright 2020 The Cinzel Project Authors (https://github.com/NDISCOVER/Cinzel)
+  May differ from the original font (subset, renamed or redrawn)
+
+neoclassical/spectral.woff2: Spectral, OFL-1.1, licenses/spectral.txt
+  Copyright 2017 The Spectral Project Authors (https://github.com/productiontype/Spectral)
+  May differ from the original font (subset, renamed or redrawn)
+
+neumorphism/nunito.woff2: Nunito, OFL-1.1, licenses/nunito.txt
+  Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito)
+  May differ from the original font (subset, renamed or redrawn)
+
+oasis/logo.woff2: El Messiri, OFL-1.1, licenses/elmessiri.txt
+  Copyright 2015 The El Messiri Project Authors (https://github.com/Gue3bara/El-Messiri)
+  May differ from the original font (subset, renamed or redrawn)
+
+oasis/text.woff2: El Messiri, OFL-1.1, licenses/elmessiri.txt
+  Copyright 2015 The El Messiri Project Authors (https://github.com/Gue3bara/El-Messiri)
+  May differ from the original font (subset, renamed or redrawn)
+
+old_money/caslon-display.woff2: Libre Caslon Display, OFL-1.1, licenses/librecaslondisplay.txt
+  Copyright 2012 The Libre Caslon Display Authors (https://github.com/impallari/Libre-Caslon-Display)
+  May differ from the original font (subset, renamed or redrawn)
+
+old_money/caslon-text.woff2: Libre Caslon Text, OFL-1.1, licenses/librecaslontext.txt
+  Copyright 2018 The Libre Caslon Text Project Authors (https://github.com/thundernixon/Libre-Caslon)
+  May differ from the original font (subset, renamed or redrawn)
+
+orchard/logo.woff2: Gloock, OFL-1.1, licenses/gloock.txt
+  Copyright 2022 The Gloock Project Authors (https://github.com/duartp/gloock)
+  May differ from the original font (subset, renamed or redrawn)
+
+orchard/text.woff2: Cabin, OFL-1.1, licenses/cabin.txt
+  Copyright 2018 The Cabin Project Authors (https://github.com/impallari/Cabin.git)
+  May differ from the original font (subset, renamed or redrawn)
+
+origami/logo.woff2: original drawing by G-Aesthetics
+
+origami/text.woff2: Kumbh Sans, OFL-1.1, licenses/kumbhsans.txt
+  Copyright 2020 The KumbhSans Project Authors (https://github.com/xconsau/KumbhSans)
+  May differ from the original font (subset, renamed or redrawn)
+
+otterboot/logo.woff2: Fraunces, OFL-1.1, licenses/fraunces.txt
+  Copyright 2018 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces)
+  May differ from the original font (subset, renamed or redrawn)
+
+otterboot/text.woff2: Fraunces, OFL-1.1, licenses/fraunces.txt
+  Copyright 2018 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces)
+  May differ from the original font (subset, renamed or redrawn)
+
+paper_collage/logo.woff2: Londrina Solid, OFL-1.1, licenses/londrinasolid.txt
+  Copyright 2011 The Londrina Solid Authors (https://github.com/marcelommp/Londrina-Typeface), with Reserved Font Name "Londrina Solid”
+  May differ from the original font (subset, renamed or redrawn)
+
+paper_collage/text.woff2: Bricolage Grotesque, OFL-1.1, licenses/bricolagegrotesque.txt
+  Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage)
+  May differ from the original font (subset, renamed or redrawn)
+
+papierfahnen/logo.woff2: Caprasimo, OFL-1.1, licenses/caprasimo.txt
+  Copyright 2023 The Caprasimo Project Authors (https://github.com/docrepair-fonts/caprasimo-fonts).
+  May differ from the original font (subset, renamed or redrawn)
+
+papierfahnen/text.woff2: Figtree, OFL-1.1, licenses/figtree.txt
+  Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)
+  May differ from the original font (subset, renamed or redrawn)
+
+parisian_chic/logo.woff2: Bodoni Moda, OFL-1.1, licenses/bodonimoda.txt
+  Copyright 2020 The Bodoni Moda Project Authors (https://github.com/indestructible-type/Bodoni)
+  May differ from the original font (subset, renamed or redrawn)
+
+parisian_chic/text.woff2: Jost, OFL-1.1, licenses/jost.txt
+  Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type)
+  May differ from the original font (subset, renamed or redrawn)
+
+pilzgeflecht/hut.woff2: Caprasimo, OFL-1.1, licenses/caprasimo.txt
+  Copyright 2023 The Caprasimo Project Authors (https://github.com/docrepair-fonts/caprasimo-fonts).
+  May differ from the original font (subset, renamed or redrawn)
+
+pilzgeflecht/text.woff2: Gupter, OFL-1.1, licenses/gupter.txt
+  Copyright 2019 The Gupter Project Authors (https://github.com/octaviopardo/GUPTER)
+  May differ from the original font (subset, renamed or redrawn)
+
+pinselblumen/schrift.woff2: Kurale, OFL-1.1, licenses/kurale.txt
+  Copyright 2013 The Kurale Project Authors (edu@tipo.net.ar)
+  May differ from the original font (subset, renamed or redrawn)
+
+pixelhafen/schrift.woff2: Press Start 2P, OFL-1.1, licenses/pressstart2p.txt
+  Copyright 2012 The Press Start 2P Project Authors (cody@zone38.net), with Reserved Font Name "Press Start 2P".
+  May differ from the original font (subset, renamed or redrawn)
+
+plattennacht/text.woff2: Archivo, OFL-1.1, licenses/archivo.txt
+  Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+  May differ from the original font (subset, renamed or redrawn)
+
+plattennacht/titel.woff2: Fraunces, OFL-1.1, licenses/fraunces.txt
+  Copyright 2018 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces)
+  May differ from the original font (subset, renamed or redrawn)
+
+poolraeume/outfit.woff2: Outfit, OFL-1.1, licenses/outfit.txt
+  Copyright 2021 The Outfit Project Authors (https://github.com/Outfitio/Outfit-Fonts)
+  May differ from the original font (subset, renamed or redrawn)
+
+prismenraum/text.woff2: Jost, OFL-1.1, licenses/jost.txt
+  Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type)
+  May differ from the original font (subset, renamed or redrawn)
+
+ps1nacht/logo.woff2: Archivo, OFL-1.1, licenses/archivo.txt
+  Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+  May differ from the original font (subset, renamed or redrawn)
+
+ps1nacht/menue.woff2: original drawing by G-Aesthetics
+
+punktmeer/logo.woff2: Doto, OFL-1.1, licenses/doto.txt
+  Copyright 2024 The Doto Project Authors (https://github.com/oliverlalan/Doto)
+  May differ from the original font (subset, renamed or redrawn)
+
+punktmeer/text.woff2: Geist, OFL-1.1, licenses/geist.txt
+  Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)
+  May differ from the original font (subset, renamed or redrawn)
+
+rainy_day/logo.woff2: Playpen Sans, OFL-1.1, licenses/playpensans.txt
+  Copyright 2023 The Playpen Sans Project Authors (https://github.com/TypeTogether/Playpen-Sans)
+  May differ from the original font (subset, renamed or redrawn)
+
+rainy_day/text.woff2: Hanken Grotesk, OFL-1.1, licenses/hankengrotesk.txt
+  Copyright 2021 The Hanken Grotesk Project Authors (https://github.com/marcologous/hanken-grotesk)
+  May differ from the original font (subset, renamed or redrawn)
+
+raumstation/oxanium.woff2: Oxanium, OFL-1.1, licenses/oxanium.txt
+  Copyright 2019 The Oxanium Project Authors (https://github.com/sevmeyer/oxanium)
+  May differ from the original font (subset, renamed or redrawn)
+
+regenzimmer/logo.woff2: Fraunces, OFL-1.1, licenses/fraunces.txt
+  Copyright 2018 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces)
+  May differ from the original font (subset, renamed or redrawn)
+
+regenzimmer/text.woff2: Fraunces, OFL-1.1, licenses/fraunces.txt
+  Copyright 2018 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces)
+  May differ from the original font (subset, renamed or redrawn)
+
+risograph/text.woff2: Work Sans, OFL-1.1, licenses/worksans.txt
+  Copyright 2019 The Work Sans Project Authors (https://github.com/weiweihuanghuang/Work-Sans)
+  May differ from the original font (subset, renamed or redrawn)
+
+risograph/titel.woff2: Bowlby One, OFL-1.1, licenses/bowlbyone.txt
+  Copyright (c) 2011 by vernon adams (vern@newtypography.co.uk), with Reserved Font Names "Bowlby" "Bowlby One" and "Bowlby One SC"
+  May differ from the original font (subset, renamed or redrawn)
+
+riviera/logo.woff2: Young Serif, OFL-1.1, licenses/youngserif.txt
+  Copyright 2023 The Young Serif Project Authors (https://github.com/noirblancrouge/YoungSerif)
+  May differ from the original font (subset, renamed or redrawn)
+
+riviera/text-500.woff2: Mulish, OFL-1.1, licenses/mulish.txt
+  Copyright 2016 The Mulish Project Authors (https://github.com/googlefonts/mulish)
+  May differ from the original font (subset, renamed or redrawn)
+
+riviera/text-700.woff2: Mulish, OFL-1.1, licenses/mulish.txt
+  Copyright 2016 The Mulish Project Authors (https://github.com/googlefonts/mulish)
+  May differ from the original font (subset, renamed or redrawn)
+
+rococo/logo.woff2: Petit Formal Script, OFL-1.1, licenses/petitformalscript.txt
+  Copyright (c) 2011, Pablo Impallari (www.impallari.com|impallari@gmail.com), Copyright (c) 2011, Brenda Gallo. (gbrenda1987@gmail.com), Copyright (c) 2011, Rodrigo Fuenzalida (www.rfuenzalida.com|hello@rfuenzalida.com), with Reserved Font Name Petit Formal Script.
+  May differ from the original font (subset, renamed or redrawn)
+
+rococo/text.woff2: Libre Baskerville, OFL-1.1, licenses/librebaskerville.txt
+  Copyright 2012 The Libre Baskerville Project Authors (https://github.com/impallari/Libre-Baskerville) with Reserved Font Name Libre Baskerville.
+  Unmodified copy of @fontsource/libre-baskerville@5.3.1/files/libre-baskerville-latin-400-normal.woff2
+
+rotdruck/logo.woff2: Gravitas One, OFL-1.1, licenses/gravitasone.txt
+  Copyright (c) 2011 by Sorkin Type Co (www.sorkintype.com), with Reserved Font Name "Gravitas".
+  May differ from the original font (subset, renamed or redrawn)
+
+rotdruck/text.woff2: Instrument Sans, OFL-1.1, licenses/instrumentsans.txt
+  Copyright 2022 The Instrument Sans Project Authors (https://github.com/Instrument/instrument-sans)
+  May differ from the original font (subset, renamed or redrawn)
+
+safari/logo.woff2: Goudy Bookletter 1911, OFL-1.1, licenses/goudybookletter1911.txt
+  Copyright (c) 2010, Barry Schwartz (crudfactory.com)
+  May differ from the original font (subset, renamed or redrawn)
+
+safari/text.woff2: Zilla Slab, OFL-1.1, licenses/zillaslab.txt
+  Copyright 2017, The Mozilla Foundation
+  May differ from the original font (subset, renamed or redrawn)
+
+samtstunde/logo.woff2: Bodoni Moda, OFL-1.1, licenses/bodonimoda.txt
+  Copyright 2020 The Bodoni Moda Project Authors (https://github.com/indestructible-type/Bodoni)
+  May differ from the original font (subset, renamed or redrawn)
+
+samtstunde/menue.woff2: Alegreya Sans, OFL-1.1, licenses/alegreyasans.txt
+  Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)
+  May differ from the original font (subset, renamed or redrawn)
+
+samtstunde/text.woff2: Marcellus, OFL-1.1, licenses/marcellus.txt
+  Copyright (c) 2012, Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved Font Names "Marcellus"
+  Unmodified copy of @fontsource/marcellus@5.3.1/files/marcellus-latin-400-normal.woff2
+
+sandkreise/logo.woff2: Unbounded, OFL-1.1, licenses/unbounded.txt
+  Copyright 2022 The Unbounded Project Authors (https://github.com/googlefonts/unbounded)
+  May differ from the original font (subset, renamed or redrawn)
+
+sandkreise/text.woff2: Figtree, OFL-1.1, licenses/figtree.txt
+  Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)
+  May differ from the original font (subset, renamed or redrawn)
+
+schwarzesloch/logo.woff2: Jost, OFL-1.1, licenses/jost.txt
+  Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type)
+  May differ from the original font (subset, renamed or redrawn)
+
+schwarzesloch/text.woff2: Jost, OFL-1.1, licenses/jost.txt
+  Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type)
+  May differ from the original font (subset, renamed or redrawn)
+
+shibuya/logo.woff2: Dela Gothic One, OFL-1.1, licenses/delagothicone.txt
+  Copyright 2020 The Dela Gothic Project Authors (https://github.com/syakuzen/DelaGothic)
+  May differ from the original font (subset, renamed or redrawn)
+
+shibuya/text.woff2: M PLUS 1, OFL-1.1, licenses/mplus1.txt
+  Copyright 2021 The M+ FONTS Project Authors (https://github.com/coz-m/MPLUS_FONTS)
+  May differ from the original font (subset, renamed or redrawn)
+
+silbersterne/logo.woff2: Unbounded, OFL-1.1, licenses/unbounded.txt
+  Copyright 2022 The Unbounded Project Authors (https://github.com/googlefonts/unbounded)
+  May differ from the original font (subset, renamed or redrawn)
+
+silbersterne/text.woff2: Geist, OFL-1.1, licenses/geist.txt
+  Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)
+  May differ from the original font (subset, renamed or redrawn)
+
+skatepark/logo.woff2: Sedgwick Ave Display, OFL-1.1, licenses/sedgwickavedisplay.txt
+  Copyright 2017 The Sedgwick Ave Project Authors (https://github.com/googlefonts/sedgwickave)
+  May differ from the original font (subset, renamed or redrawn)
+
+skatepark/text-fett.woff2: Barlow Condensed, OFL-1.1, licenses/barlowcondensed.txt
+  Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+  May differ from the original font (subset, renamed or redrawn)
+
+skatepark/text.woff2: Barlow Condensed, OFL-1.1, licenses/barlowcondensed.txt
+  Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+  May differ from the original font (subset, renamed or redrawn)
+
+solarpunk/logo.woff2: Federo, OFL-1.1, licenses/federo.txt
+  Copyright (c) 2011, Cyreal (www.cyreal.org), with Reserved Font Name "Federo".
+  May differ from the original font (subset, renamed or redrawn)
+
+solarpunk/text-fett.woff2: Overlock, OFL-1.1, licenses/overlock.txt
+  Copyright (c) 2011, Dario Manuel Muhafara (http://www.tipo.net.ar), with Reserved Font Names "Overlock" "Overlock SC"
+  Unmodified copy of @fontsource/overlock@5.3.1/files/overlock-latin-700-normal.woff2
+
+solarpunk/text.woff2: Overlock, OFL-1.1, licenses/overlock.txt
+  Copyright (c) 2011, Dario Manuel Muhafara (http://www.tipo.net.ar), with Reserved Font Names "Overlock" "Overlock SC"
+  Unmodified copy of @fontsource/overlock@5.3.1/files/overlock-latin-400-normal.woff2
+
+sonderdruck/logo.woff2: Schibsted Grotesk, OFL-1.1, licenses/schibstedgrotesk.txt
+  Copyright 2023 The Schibsted-Grotesk Project Authors (https://github.com/schibsted/schibsted-grotesk)
+  May differ from the original font (subset, renamed or redrawn)
+
+sonderdruck/text.woff2: Schibsted Grotesk, OFL-1.1, licenses/schibstedgrotesk.txt
+  Copyright 2023 The Schibsted-Grotesk Project Authors (https://github.com/schibsted/schibsted-grotesk)
+  May differ from the original font (subset, renamed or redrawn)
+
+steampunk/logo.woff2: Besley, OFL-1.1, licenses/besley.txt
+  Copyright 2020 The Besley Project Authors (https://github.com/indestructible-type/Besley)
+  May differ from the original font (subset, renamed or redrawn)
+
+steampunk/text.woff2: Besley, OFL-1.1, licenses/besley.txt
+  Copyright 2020 The Besley Project Authors (https://github.com/indestructible-type/Besley)
+  May differ from the original font (subset, renamed or redrawn)
+
+sternengewoelbe/logo.woff2: Lalezar, OFL-1.1, licenses/lalezar.txt
+  Copyright 2015 The Lalezar Project Authors (https://github.com/BornaIz/Lalezar)
+  May differ from the original font (subset, renamed or redrawn)
+
+sternengewoelbe/text.woff2: Markazi Text, OFL-1.1, licenses/markazitext.txt
+  Copyright 2017 The Markazi Text Project Authors (https://github.com/BornaIz/markazitext)
+  May differ from the original font (subset, renamed or redrawn)
+
+strickzeug/logo.woff2: original drawing by G-Aesthetics
+
+strickzeug/text.woff2: Nunito, OFL-1.1, licenses/nunito.txt
+  Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito)
+  May differ from the original font (subset, renamed or redrawn)
+
+sturmfront/logo.woff2: Big Shoulders, OFL-1.1, licenses/bigshoulders.txt
+  Copyright 2019 The Big Shoulders Project Authors (https://github.com/xotypeco/big_shoulders)
+  May differ from the original font (subset, renamed or redrawn)
+
+sturmfront/text.woff2: Barlow Semi Condensed, OFL-1.1, licenses/barlowsemicondensed.txt
+  Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+  May differ from the original font (subset, renamed or redrawn)
+
+suchindex/logo.woff2: Be Vietnam Pro and Wix Madefor Display, OFL-1.1, licenses/suchindexlogo.txt
+  Copyright 2021 The Be Vietnam Pro Project Authors (https://github.com/bettergui/BeVietnamPro); Copyright 2023 The Wix Madefor Project Authors (https://github.com/wix/wixmadefor)
+  May differ from the original font (subset, renamed or redrawn)
+
+suchindex/text.woff2: Hanken Grotesk and Bebas Neue, OFL-1.1, licenses/suchindextext.txt
+  Copyright 2021 The Hanken Grotesk Project Authors (https://github.com/marcologous/hanken-grotesk); Copyright © 2010 by Dharma Type.
+  May differ from the original font (subset, renamed or redrawn)
+
+suchindex/leiste.woff2: Hanken Grotesk, OFL-1.1, licenses/hankengrotesk.txt
+  Copyright 2021 The Hanken Grotesk Project Authors (https://github.com/marcologous/hanken-grotesk)
+  May differ from the original font (subset, renamed or redrawn)
+
+suchindex/knopf.woff2: Hanken Grotesk and Bebas Neue, OFL-1.1, licenses/suchindextext.txt
+  Copyright 2021 The Hanken Grotesk Project Authors (https://github.com/marcologous/hanken-grotesk); Copyright © 2010 by Dharma Type.
+  May differ from the original font (subset, renamed or redrawn)
+
+sumi_ink/schriftzug.woff2: East Sea Dokdo, OFL-1.1, licenses/eastseadokdo.txt
+  Copyright (c) YoonDesign Inc. All Rights Reserved.
+  May differ from the original font (subset, renamed or redrawn)
+
+sumi_ink/yuji-syuku.woff2: Yuji Syuku, OFL-1.1, licenses/yujisyuku.txt
+  Copyright 2021 The Yuji Project Authors (https://github.com/Kinutafontfactory/Yuji)
+  May differ from the original font (subset, renamed or redrawn)
+
+swiss_style/text.woff2: Inter Tight, OFL-1.1, licenses/intertight.txt
+  Copyright 2022 The Inter Project Authors (https://github.com/rsms/inter-tight)
+  May differ from the original font (subset, renamed or redrawn)
+
+synthwave/exo.woff2: Exo 2, OFL-1.1, licenses/exo2.txt
+  Copyright 2013 The Exo 2 Project Authors (https://github.com/googlefonts/Exo-2.0)
+  May differ from the original font (subset, renamed or redrawn)
+
+synthwave/logo.woff2: Audiowide, OFL-1.1, licenses/audiowide.txt
+  Copyright (c) 2012, Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved Font Names "Audiowide"
+  May differ from the original font (subset, renamed or redrawn)
+
+terminal/logo.woff2: original drawing by G-Aesthetics
+
+terminal/schrift.woff2: Cascadia Mono, OFL-1.1, licenses/cascadiamono.txt
+  Copyright (c) 2019 - Present, Microsoft Corporation, with Reserved Font Name Cascadia Code.
+  May differ from the original font (subset, renamed or redrawn)
+
+tigerberg/logo.woff2: Yeon Sung, OFL-1.1, licenses/yeonsung.txt
+  Copyright 2018 The BM YEONSUNG Project Authors
+  May differ from the original font (subset, renamed or redrawn)
+
+tigerberg/text.woff2: Gowun Batang, OFL-1.1, licenses/gowunbatang.txt
+  Copyright 2021 The Gowun Batang Project Authors (https://github.com/yangheeryu/Gowun-Batang)
+  May differ from the original font (subset, renamed or redrawn)
+
+tomato_girl/logo.woff2: Oleo Script, OFL-1.1, licenses/oleoscript.txt
+  Copyright (c) 2012, Soytutype (contact@soytutype.com.ar|soytutype@gmail.com), with Reserved Font Name "Oleo Script"
+  May differ from the original font (subset, renamed or redrawn)
+
+tomato_girl/text.woff2: Figtree, OFL-1.1, licenses/figtree.txt
+  Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)
+  May differ from the original font (subset, renamed or redrawn)
+
+ueberdruck/logo.woff2: League Spartan, OFL-1.1, licenses/leaguespartan.txt
+  Copyright 2020 The League Spartan Project Authors (https://github.com/theleagueof/league-spartan)
+  May differ from the original font (subset, renamed or redrawn)
+
+ueberdruck/text.woff2: League Spartan, OFL-1.1, licenses/leaguespartan.txt
+  Copyright 2020 The League Spartan Project Authors (https://github.com/theleagueof/league-spartan)
+  May differ from the original font (subset, renamed or redrawn)
+
+vaporbueste/logo.woff2: Kalnia Glaze, OFL-1.1, licenses/kalniaglaze.txt
+  Copyright 2022 The Kalnia Glaze Project Authors (https://github.com/fridamedrano/Kalnia-Glaze)
+  May differ from the original font (subset, renamed or redrawn)
+
+vaporbueste/text.woff2: Archivo, OFL-1.1, licenses/archivo.txt
+  Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+  May differ from the original font (subset, renamed or redrawn)
+
+vineyard/logo.woff2: IM FELL Great Primer, OFL-1.1, licenses/imfellgreatprimer.txt
+  Copyright (c) 2010, Igino Marini (mail@iginomarini.com)
+  May differ from the original font (subset, renamed or redrawn)
+
+vineyard/text.woff2: Alegreya Sans, OFL-1.1, licenses/alegreyasans.txt
+  Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)
+  May differ from the original font (subset, renamed or redrawn)
+
+voxel/logo.woff2: Jersey 10, OFL-1.1, licenses/jersey10.txt
+  Copyright 2023 The Soft Type Project Authors (https://github.com/scfried/soft-type-jersey)
+  May differ from the original font (subset, renamed or redrawn)
+
+voxel/text.woff2: Rubik, OFL-1.1, licenses/rubik.txt
+  Copyright 2015 The Rubik Project Authors (https://github.com/googlefonts/rubik)
+  May differ from the original font (subset, renamed or redrawn)
+
+wabenwelt/oxanium.woff2: Oxanium, OFL-1.1, licenses/oxanium.txt
+  Copyright 2019 The Oxanium Project Authors (https://github.com/sevmeyer/oxanium)
+  May differ from the original font (subset, renamed or redrawn)
+
+wabi_sabi/logo.woff2: Shippori Mincho, OFL-1.1, licenses/shipporimincho.txt
+  Copyright 2021 The Shippori Mincho Project Authors (https://github.com/fontdasu/ShipporiMincho)
+  May differ from the original font (subset, renamed or redrawn)
+
+wabi_sabi/text.woff2: Zen Old Mincho, OFL-1.1, licenses/zenoldmincho.txt
+  Copyright 2021 The Zen Old Mincho Project Authors (https://github.com/googlefonts/zen-oldmincho)
+  May differ from the original font (subset, renamed or redrawn)
+
+western/logo.woff2: Rye, OFL-1.1, licenses/rye.txt
+  Copyright (c) 2011 by Sorkin Type Co (www.sorkintype.com), with Reserved Font Name "Rye".
+  May differ from the original font (subset, renamed or redrawn)
+
+western/text.woff2: Zilla Slab, OFL-1.1, licenses/zillaslab.txt
+  Copyright 2017, The Mozilla Foundation
+  May differ from the original font (subset, renamed or redrawn)
+
+whimsigoth/logo.woff2: Griffy, OFL-1.1, licenses/griffy.txt
+  Copyright (c) 2012, Font Diner (www.fontdiner.com), with Reserved Font Name "Griffy".
+  May differ from the original font (subset, renamed or redrawn)
+
+whimsigoth/text.woff2: Caudex, OFL-1.1, licenses/caudex.txt
+  Copyright (c) 2011, Hjort Nidudsson (http://caudex.sf.net), with Reserved Font Name Caudex.
+  Unmodified copy of @fontsource/caudex@5.3.1/files/caudex-latin-400-normal.woff2
+
+wonderland/logo.woff2: Gloock, OFL-1.1, licenses/gloock.txt
+  Copyright 2022 The Gloock Project Authors (https://github.com/duartp/gloock)
+  May differ from the original font (subset, renamed or redrawn)
+
+wonderland/text.woff2: Fraunces, OFL-1.1, licenses/fraunces.txt
+  Copyright 2018 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces)
+  May differ from the original font (subset, renamed or redrawn)
+
+zellkosmos/logo.woff2: Comfortaa, OFL-1.1, licenses/comfortaa.txt
+  Copyright 2011 The Comfortaa Project Authors (https://github.com/alexeiva/comfortaa), with Reserved Font Name "Comfortaa".
+  May differ from the original font (subset, renamed or redrawn)
+
+zellkosmos/text.woff2: Spline Sans, OFL-1.1, licenses/splinesans.txt
+  Copyright 2021 The Spline Sans Project Authors (https://github.com/SorkinType/SplineSans)
+  May differ from the original font (subset, renamed or redrawn)
+
+zugschrift/logo.woff2: League Gothic, OFL-1.1, licenses/leaguegothic.txt
+  Copyright 2010 The League Gothic Project Authors (https://github.com/theleagueof/league-gothic)
+  May differ from the original font (subset, renamed or redrawn)
+
+zugschrift/text.woff2: Antonio, OFL-1.1, licenses/antonio.txt
+  Copyright 2013 The Antonio Project Authors (https://github.com/googlefonts/antonioFont)
+  May differ from the original font (subset, renamed or redrawn)
+
+
+Code in the shaders of the scenes, part of the extension
+
+Hash without Sine: MIT, licenses/hashwithoutsine.txt
+  https://www.shadertoy.com/view/4djSRW
+
+2D distance functions: MIT, licenses/inigoquilez.txt
+  https://iquilezles.org/articles/

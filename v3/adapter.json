@@ -1,1 +1,1 @@
-{"rev":3,"blockedThemes":[]}
+{"rev":4,"blockedThemes":[],"rules":[{"id":"logo-umlenken","for":{"has":[{"cls":"mV3xPq"}]},"part":"logo","do":"assign","at":[{"tag":"svg","cls":"ESTs9d"}]}]}

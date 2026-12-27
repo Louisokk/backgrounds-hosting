@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "regeln": {
+    "logo-umlenken": {
+      "ziele": [
+        "logo-werbebild"
+      ],
+      "soll": [
+        {
+          "an": "svg.ESTs9d path",
+          "was": "fill",
+          "ohne": [
+            "rgb(255, 255, 255)"
+          ],
+          "mit": [
+            "rgb(255, 224, 102)"
+          ]
+        }
+      ],
+      "aendert": [
+        "edge",
+        "search",
+        "button",
+        "divider"
+      ]
+    }
+  }
+}
